@@ -1,0 +1,33 @@
+{
+    "version": "0.3.0",
+    "description": "Maven dependency CLI and agent skill: effective versions, latest versions, upgrades, CVEs, health",
+    "homepage": "https://github.com/andreygrigoriev/maven-tools",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.3.0/maven-tools-0.3.0-windows-x86_64.zip",
+            "hash": "b2e4a6cda13e5fe6f88f82ace98097c13b859915df7b1fe1aee975ec9878f826",
+            "extract_dir": "maven-tools-0.3.0-windows-x86_64"
+        }
+    },
+    "bin": [
+        "maven-tools.exe",
+        [
+            "install.ps1",
+            "maven-tools-install-skill"
+        ]
+    ],
+    "notes": "Run maven-tools-install-skill to give your coding agents the maven-pom-resolve skill.",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/andreygrigoriev/maven-tools/releases/download/v$version/maven-tools-$version-windows-x86_64.zip",
+                "extract_dir": "maven-tools-$version-windows-x86_64"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}

@@ -2,28 +2,28 @@
 class MavenTools < Formula
   desc "Maven dependency CLI and agent skill: versions, upgrades, CVEs, health"
   homepage "https://github.com/andreygrigoriev/maven-tools"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.1/maven-tools-0.2.1-macos-arm64.tar.gz"
-      sha256 "e20f35d9244cfe464cb48746151a2ff184ec5f75e66e97b04d72f1ae6ea348ff"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.3.0/maven-tools-0.3.0-macos-arm64.tar.gz"
+      sha256 "873c8c3746b4e58382f28da070d2f6a93cb513980f0a0a4a464082b6fbe65255"
     end
     on_intel do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.1/maven-tools-0.2.1-macos-x86_64.tar.gz"
-      sha256 "1800518379d87687828d43154d4c0ec707910ccf75bb495219245feffdd36c46"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.3.0/maven-tools-0.3.0-macos-x86_64.tar.gz"
+      sha256 "dbbfd7b906900ff66dd851227846b8bf8df7bb118faa24b3613d5ef86994b0d9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.1/maven-tools-0.2.1-linux-arm64.tar.gz"
-      sha256 "8b67871e17a116b646c1788167c8ee13708e1f3480593d0c513429b4531deb04"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.3.0/maven-tools-0.3.0-linux-arm64.tar.gz"
+      sha256 "c24aefc74a282e7dcb61c1b5a22fb4c0b223ce94943bf05f1a72deb9ef64ad12"
     end
     on_intel do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.1/maven-tools-0.2.1-linux-x86_64.tar.gz"
-      sha256 "35d4b014bfa5bca1447fc413ea63d717f5313f2d346e8d83efa09afbbe4c58d0"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.3.0/maven-tools-0.3.0-linux-x86_64.tar.gz"
+      sha256 "a38099e331a33661ecdf3402bffc255f41bc61d6f2741e76e47072be647cde8f"
     end
   end
 
