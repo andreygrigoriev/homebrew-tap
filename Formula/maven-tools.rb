@@ -2,28 +2,28 @@
 class MavenTools < Formula
   desc "Resolve effective Maven dependency versions in pom.xml files"
   homepage "https://github.com/andreygrigoriev/maven-tools"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.1.0/maven-tools-0.1.0-macos-arm64.tar.gz"
-      sha256 "3ca095ec882d7f2c2d14dbf96d4b5a3a57977b5b8d07fc5b8db2229766657225"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.0/maven-tools-0.2.0-macos-arm64.tar.gz"
+      sha256 "959cd8d437bbe319455322e31f7cef8c2e9e628be0f6be0e9fea2488db485460"
     end
     on_intel do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.1.0/maven-tools-0.1.0-macos-x86_64.tar.gz"
-      sha256 "176a3ba04cc705d3eb6faeddf133546ac74e8b4b9ff0e1cb701a5883d0640e93"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.0/maven-tools-0.2.0-macos-x86_64.tar.gz"
+      sha256 "c431843722410484762342cd53e1e1b6a03fa6d070f994a9b8ce63474f2fed67"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.1.0/maven-tools-0.1.0-linux-arm64.tar.gz"
-      sha256 "af18765faef4d3091eb30009dba8096295ec7f373b02880691994132b4eae5a3"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.0/maven-tools-0.2.0-linux-arm64.tar.gz"
+      sha256 "e68db05959f80869283bfec1ed4b0c5033305f043f177e41fb955e99863fbc13"
     end
     on_intel do
-      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.1.0/maven-tools-0.1.0-linux-x86_64.tar.gz"
-      sha256 "822bc8caade27016da2bfc327ba483fa0cc53a1cbffb91a596c3d5536fceffa6"
+      url "https://github.com/andreygrigoriev/maven-tools/releases/download/v0.2.0/maven-tools-0.2.0-linux-x86_64.tar.gz"
+      sha256 "aedebeccbad0f22fc58d34c7b0a0887447b1c4662b69fac534dfd4c21ce0c8d7"
     end
   end
 
